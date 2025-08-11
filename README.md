@@ -1,16 +1,26 @@
-## Hi there 👋
+# Olá, eu sou o Jônatas Mariano.
 
-<!--
-**JONATASM77/JONATASM77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante em início da jornada no mundo da tecnologia, com muita vontade de aprender e crescer. 🚀
 
-Here are some ideas to get you started:
+## 👨‍🎓 Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Universitário de Análise e Desenvolvimento de Sistemas (início: agosto de 2025)
+- 📍 Apaixonado por aprender coisas novas
+- 🗣️ Gosto de conversar, cantar, tocar violão, ler, assistir filmes e séries.
+- 💡 Interessado em áreas como desenvolvimento web, banco de dados e muito mais!
+
+##  🛠️ O que estou aprendendo atualmente 
+
+- Lógica de programação
+- Git e GitHub
+- Organização de projetos no GitHub
+  
+## 📌 Meus objetivos
+
+- Desenvolver meus primeiros projetos
+- Compartilhar meus estudos aqui no GitHub
+- Evoluir como programador e explorar diferentes áreas da tecnologia
+
+## 📫 Vamos nos conectar?
+  
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonatas-mariano)
